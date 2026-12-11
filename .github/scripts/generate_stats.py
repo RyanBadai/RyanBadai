@@ -7,8 +7,8 @@ from datetime import datetime, timezone
 USERNAME = "RyanBadai"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
-# Gradasi monokrom untuk 5 bahasa teratas
-MONO_SHADES = ["#FFFFFF", "#C9D1D9", "#8B949E", "#6E7681", "#484F58"]
+# Gradasi Pure Black & White
+MONO_SHADES = ["#FFFFFF", "#D4D4D4", "#A3A3A3", "#737373", "#525252"]
 
 def gh_graphql(query, variables):
     req = urllib.request.Request(
@@ -73,7 +73,6 @@ for idx, (name, size) in enumerate(sorted_langs):
     color = MONO_SHADES[idx % len(MONO_SHADES)]
     langs.append((name, pct, color))
 
-# Radar chart coordinates (center: 230, 205, max radius: 95)
 cx, cy, max_r = 230, 205, 95
 n = max(len(langs), 3)
 angles = [(-math.pi / 2) + (2 * math.pi * i / n) for i in range(n)]
@@ -85,11 +84,11 @@ for level in [0.25, 0.5, 0.75, 1.0]:
         for a in angles
     ]
     grid_polygons.append(
-        f'<polygon points="{" ".join(pts)}" fill="none" stroke="#30363D" stroke-width="1"/>'
+        f'<polygon points="{" ".join(pts)}" fill="none" stroke="#262626" stroke-width="1"/>'
     )
 
 axes_lines = [
-    f'<line x1="{cx}" y1="{cy}" x2="{cx + max_r * math.cos(a):.1f}" y2="{cy + max_r * math.sin(a):.1f}" stroke="#30363D" stroke-width="1"/>'
+    f'<line x1="{cx}" y1="{cy}" x2="{cx + max_r * math.cos(a):.1f}" y2="{cy + max_r * math.sin(a):.1f}" stroke="#262626" stroke-width="1"/>'
     for a in angles
 ]
 
@@ -115,10 +114,9 @@ for i, (name, pct, _) in enumerate(langs):
         anchor = "end"
     short_name = "Jupyter" if name == "Jupyter Notebook" else name
     labels.append(
-        f'<text x="{lx:.1f}" y="{ly:.1f}" fill="#E6EDF3" font-size="13" text-anchor="{anchor}" dominant-baseline="middle">{short_name}</text>'
+        f'<text x="{lx:.1f}" y="{ly:.1f}" fill="#FFFFFF" font-size="13" text-anchor="{anchor}" dominant-baseline="middle">{short_name}</text>'
     )
 
-# Stacked bar + progress bars on right panel
 bar_x, bar_w = 495, 395
 curr_x = bar_x
 stacked_segs = []
@@ -136,9 +134,9 @@ for i, (name, pct, color) in enumerate(langs):
     fill_w = max((pct / 100) * bar_w, 4)
     lang_rows.append(f"""
     <circle cx="{bar_x + 6}" cy="{y - 4}" r="6" fill="{color}"/>
-    <text x="{bar_x + 22}" y="{y}" fill="#E6EDF3" font-size="14">{name}</text>
+    <text x="{bar_x + 22}" y="{y}" fill="#FFFFFF" font-size="14">{name}</text>
     <text x="{bar_x + bar_w}" y="{y}" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="end">{pct_str}</text>
-    <rect x="{bar_x}" y="{y + 10}" width="{bar_w}" height="5" rx="2.5" fill="#21262D"/>
+    <rect x="{bar_x}" y="{y + 10}" width="{bar_w}" height="5" rx="2.5" fill="#171717"/>
     <rect x="{bar_x}" y="{y + 10}" width="{fill_w:.1f}" height="5" rx="2.5" fill="{color}"/>
     """)
 
@@ -148,41 +146,41 @@ svg = f"""<svg width="920" height="465" viewBox="0 0 920 465" fill="none" xmlns=
   <style>
     text {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }}
   </style>
-  <rect width="920" height="465" rx="12" fill="#0D1117"/>
+  <rect width="920" height="465" rx="12" fill="#000000"/>
 
   <!-- Left Card: Language Radar -->
-  <rect x="12" y="12" width="442" height="332" rx="10" fill="#0D1117" stroke="#E6EDF3" stroke-width="1.5"/>
+  <rect x="12" y="12" width="442" height="332" rx="10" fill="#000000" stroke="#FFFFFF" stroke-width="1.5"/>
   <text x="34" y="46" fill="#FFFFFF" font-size="18" font-weight="600">Language radar</text>
   {"".join(grid_polygons)}
   {"".join(axes_lines)}
-  <polygon points="{" ".join(data_pts)}" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="2.5"/>
+  <polygon points="{" ".join(data_pts)}" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-width="2.5"/>
   {"".join(dots)}
   {"".join(labels)}
-  <text x="34" y="326" fill="#8B949E" font-size="13">Code proportion by language, square root scale</text>
+  <text x="34" y="326" fill="#A3A3A3" font-size="13">Code proportion by language, square root scale</text>
 
   <!-- Right Card: Top Languages -->
-  <rect x="466" y="12" width="442" height="332" rx="10" fill="#0D1117" stroke="#E6EDF3" stroke-width="1.5"/>
+  <rect x="466" y="12" width="442" height="332" rx="10" fill="#000000" stroke="#FFFFFF" stroke-width="1.5"/>
   <text x="495" y="46" fill="#FFFFFF" font-size="18" font-weight="600">Top languages</text>
   {"".join(stacked_segs)}
   {"".join(lang_rows)}
-  <text x="495" y="326" fill="#8B949E" font-size="13">updated on {today}</text>
+  <text x="495" y="326" fill="#A3A3A3" font-size="13">updated on {today}</text>
 
   <!-- Bottom Card: Summary Stats -->
-  <rect x="12" y="358" width="896" height="95" rx="10" fill="#0D1117" stroke="#E6EDF3" stroke-width="1.5"/>
+  <rect x="12" y="358" width="896" height="95" rx="10" fill="#000000" stroke="#FFFFFF" stroke-width="1.5"/>
 
-  <text x="36" y="388" fill="#8B949E" font-size="13">Repositories</text>
+  <text x="36" y="388" fill="#A3A3A3" font-size="13">Repositories</text>
   <text x="36" y="432" fill="#FFFFFF" font-size="28" font-weight="600">{repos}</text>
-  <line x1="236" y1="376" x2="236" y2="436" stroke="#30363D" stroke-width="1"/>
+  <line x1="236" y1="376" x2="236" y2="436" stroke="#262626" stroke-width="1"/>
 
-  <text x="260" y="388" fill="#8B949E" font-size="13">Commits this year</text>
+  <text x="260" y="388" fill="#A3A3A3" font-size="13">Commits this year</text>
   <text x="260" y="432" fill="#FFFFFF" font-size="28" font-weight="600">{commits}</text>
-  <line x1="460" y1="376" x2="460" y2="436" stroke="#30363D" stroke-width="1"/>
+  <line x1="460" y1="376" x2="460" y2="436" stroke="#262626" stroke-width="1"/>
 
-  <text x="484" y="388" fill="#8B949E" font-size="13">Pull requests</text>
+  <text x="484" y="388" fill="#A3A3A3" font-size="13">Pull requests</text>
   <text x="484" y="432" fill="#FFFFFF" font-size="28" font-weight="600">{prs}</text>
-  <line x1="684" y1="376" x2="684" y2="436" stroke="#30363D" stroke-width="1"/>
+  <line x1="684" y1="376" x2="684" y2="436" stroke="#262626" stroke-width="1"/>
 
-  <text x="708" y="388" fill="#8B949E" font-size="13">Stars earned</text>
+  <text x="708" y="388" fill="#A3A3A3" font-size="13">Stars earned</text>
   <text x="708" y="432" fill="#FFFFFF" font-size="28" font-weight="600">{stars}</text>
 </svg>
 """
