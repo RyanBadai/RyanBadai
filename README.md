@@ -1,12 +1,12 @@
 <div align="center">
-  <img height="230" src="https://raw.githubusercontent.com/RyanBadai/RyanBadai/main/8f27ba95a8f6e0ce79a3db4fddeae73a_upscayl_2x_upscayl-lite-4x.png" alt="Ryan Banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/RyanBadai/RyanBadai/main/8f27ba95a8f6e0ce79a3db4fddeae73a_upscayl_2x_upscayl-lite-4x.png" alt="Ryan Banner" />
 
   <h1>Hi 👋, I'm Ryan Badai Alamsyah</h1>
 
   <p><strong>AI & Computer Vision Researcher • Data Scientist • Data Analyst</strong></p>
 
   <a href="https://ryanbadai.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=10B981&center=true&vCenter=true&width=520&lines=Building+Computer+Vision+%26+RAG+Systems;Continual+Learning+Researcher;Turning+Complex+Data+into+Insights" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Building+Computer+Vision+%26+RAG+Systems;Continual+Learning+Researcher;Turning+Complex+Data+into+Insights" alt="Typing SVG" />
   </a>
 
   <p>
@@ -35,23 +35,23 @@ I enjoy building end-to-end machine learning solutions—from curating datasets 
 
 <p>
   <a href="https://ryanbadai.github.io" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" height="38" alt="Portfolio / GitHub" />
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" height="38" alt="Portfolio / GitHub" />
   </a>
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/ryanbadai/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="38" alt="LinkedIn" />
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="38" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:ryanbadaia11@gmail.com" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gmail" height="38" alt="Gmail" />
+    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="38" alt="Gmail" />
   </a>
   &nbsp;&nbsp;
   <a href="https://twitter.com/RyanBadai2" target="_blank">
-    <img src="https://skillicons.dev/icons?i=twitter" height="38" alt="Twitter" />
+    <img src="https://skillicons.dev/icons?i=twitter&theme=dark" height="38" alt="Twitter" />
   </a>
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/ryanbadai/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" height="38" alt="Instagram" />
+    <img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="38" alt="Instagram" />
   </a>
 </p>
 
@@ -60,15 +60,7 @@ I enjoy building end-to-end machine learning solutions—from curating datasets 
 ### 🛠 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,mysql,postgres,rust,flask,html,css,git,vscode&perline=7" alt="Tech Stack" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p>
-  <img height="165" src="https://streak-stats.demolab.com?user=RyanBadai&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,mysql,postgres,rust,flask,html,css,git,vscode&perline=7&theme=dark" alt="Tech Stack" />
 </p>
 
 ---
@@ -77,9 +69,17 @@ I enjoy building end-to-end machine learning solutions—from curating datasets 
 
 <img width="100%" src="https://raw.githubusercontent.com/RyanBadai/RyanBadai/main/assets/languages-activity.svg" alt="Languages and activity" />
 
-<br /><br />
+---
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=RyanBadai.RyanBadai&left_text=PROFILE%20VIEWS&left_color=161b22&right_color=10B981" alt="Visitor Badge" />
+### 📊 GitHub Stats
+
+<p>
+  <img height="165" src="https://streak-stats.demolab.com?user=RyanBadai&hide_border=false&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+</p>
+
+<br />
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=RyanBadai.RyanBadai&left_text=PROFILE%20VIEWS&left_color=0D1117&right_color=30363D" alt="Visitor Badge" />
 
 <br /><br />
 
